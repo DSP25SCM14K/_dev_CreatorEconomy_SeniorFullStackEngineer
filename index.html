@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for senior full stack engineering, creator economy products, React, TypeScript, Python APIs, AI-native workflows, RAG, agents, and consumer-facing launches."
+    />
+    <title>Dev Kumar | Senior Full Stack Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="network-canvas" aria-hidden="true"></canvas>
+    <div class="page-shell">
+      <header class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>
+            <strong>Dev Kumar</strong>
+            <small>Senior Full Stack Engineer</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Portfolio sections">
+          <a href="#platform">Platform</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </nav>
+        <div class="profile-links">
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section-band">
+          <div class="hero-grid">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">React | TypeScript | Python | AI-native product engineering</p>
+              <h1>Creator products that feel fast, intelligent, and launch-ready.</h1>
+              <p class="hero-lede">
+                I build polished consumer-facing experiences backed by reliable Python services, product analytics,
+                RAG pipelines, and AI-assisted delivery loops from idea to production.
+              </p>
+              <p class="dynamic-line" aria-live="polite">
+                Building signal:
+                <span id="rotating-signal">creator dashboards that stay responsive under daily usage</span>
+              </p>
+              <div class="hero-actions" aria-label="Primary actions">
+                <a class="button primary" href="#projects">View Projects</a>
+                <a class="button secondary" href="#platform">Trace The Product Loop</a>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="image-stage" data-tilt-card>
+                <img
+                  src="assets/creator-platform-hero.png"
+                  alt="Dark creator platform dashboard with analytics panels, creator content cards, monetization streams, API nodes, and AI recommendation signals"
+                />
+                <div class="scan-line" aria-hidden="true"></div>
+                <div class="floating-chip chip-top">
+                  <span>Release loop</span>
+                  <strong>40% faster</strong>
+                </div>
+                <div class="floating-chip chip-bottom">
+                  <span>Recommendation lift</span>
+                  <strong>35%</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-strip reveal" aria-label="Career metrics">
+            <article>
+              <strong data-count="8" data-suffix="+">0</strong>
+              <span>years shipping production software</span>
+            </article>
+            <article>
+              <strong data-count="1000" data-suffix="+">0</strong>
+              <span>daily users served by AI product work</span>
+            </article>
+            <article>
+              <strong data-count="40" data-suffix="%">0</strong>
+              <span>student engagement lift from consumer launch</span>
+            </article>
+            <article>
+              <strong data-count="99.99" data-suffix="%">0</strong>
+              <span>uptime delivered across enterprise services</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band platform" id="platform">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Creator product architecture</p>
+            <h2>A full stack loop from creator intent to monetized feedback</h2>
+            <p>
+              Strong creator platforms need more than screens. They need reliable account flows, fast publishing
+              surfaces, content intelligence, product analytics, creator monetization, and operational feedback that
+              helps the next release get sharper.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal" aria-label="Creator platform full stack architecture diagram">
+            <div class="diagram-rail">
+              <article class="flow-node">
+                <span>01</span>
+                <h3>Creator Studio</h3>
+                <p>React and TypeScript surfaces for dashboards, publishing, onboarding, and mobile-ready workflows.</p>
+              </article>
+              <article class="flow-node">
+                <span>02</span>
+                <h3>Design System</h3>
+                <p>Reusable components, accessible patterns, state management, and responsive interaction polish.</p>
+              </article>
+              <article class="flow-node">
+                <span>03</span>
+                <h3>API Layer</h3>
+                <p>FastAPI and Flask services for REST contracts, async workflows, integrations, retries, and caching.</p>
+              </article>
+              <article class="flow-node">
+                <span>04</span>
+                <h3>AI Context</h3>
+                <p>Embeddings, pgvector retrieval, RAG, prompt engineering, LLM inference, and agent orchestration.</p>
+              </article>
+              <article class="flow-node">
+                <span>05</span>
+                <h3>Monetization</h3>
+                <p>Subscriptions, marketplace-style payments, creator revenue flows, entitlements, and product data.</p>
+              </article>
+              <article class="flow-node">
+                <span>06</span>
+                <h3>Experiment Loop</h3>
+                <p>Analytics, model evaluation, A/B learning, performance budgets, accessibility, and product insight.</p>
+              </article>
+              <article class="flow-node terminal-node">
+                <span>07</span>
+                <h3>Launch System</h3>
+                <p>CI/CD, Jest, Pytest, monitoring, technical docs, code review, and production ownership.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-band craft" aria-label="Engineering craft">
+          <div class="section-heading reveal">
+            <p class="eyebrow">How I build</p>
+            <h2>Good products are designed in the small loops users repeat every day</h2>
+          </div>
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <div class="icon-pulse" aria-hidden="true"></div>
+              <h3>Polish the core path</h3>
+              <p>
+                I care about the details users feel immediately: loading, layout, form state, empty states, keyboard
+                access, error recovery, and the last percent of interaction quality.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <div class="icon-pulse amber" aria-hidden="true"></div>
+              <h3>Make AI useful in product</h3>
+              <p>
+                RAG, embeddings, and agent workflows become valuable when they are grounded in real user context,
+                measured outcomes, and boringly reliable API behavior.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <div class="icon-pulse green" aria-hidden="true"></div>
+              <h3>Ship with feedback built in</h3>
+              <p>
+                I like release systems where tests, analytics, docs, observability, and product conversations make the
+                next iteration easier to trust.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band experience" id="experience">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Consumer-facing full stack delivery with AI-native workflows</h2>
+          </div>
+
+          <div class="experience-stack">
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI</h3>
+                <p>Software Engineer (Senior Full Stack, AI-Native) | Chicago, IL</p>
+              </div>
+              <ul>
+                <li>
+                  Launched customer-facing AI hiring agent product for 1K+ daily users by building polished, performant
+                  React.js and TypeScript interfaces with reusable components and state management, owning features from
+                  concept to production.
+                </li>
+                <li>
+                  Improved recommendation accuracy 35% in production by developing RAG and embedding-based matching
+                  pipelines with PostgreSQL (pgvector) vector retrieval, prompt engineering, and LLM inference via
+                  OpenAI APIs.
+                </li>
+                <li>
+                  Accelerated feature delivery ~40% by embedding AI-native workflows (Cursor, Claude Code, GitHub
+                  Copilot) across specification writing, implementation, debugging, test generation, and code review.
+                </li>
+                <li>
+                  Sustained sub-second latency on systems supporting high-volume daily interactions by pairing optimized
+                  React UIs with asynchronous FastAPI services, Redis caching, and API integrations (Greenhouse ATS,
+                  calendar) with monitoring and retries.
+                </li>
+                <li>
+                  Influenced product direction and architecture by partnering with product, design, AI PMs, and ML
+                  engineers in Agile teams, shipping GenAI features with CI/CD automation and Pytest/Jest coverage.
+                </li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc</h3>
+                <p>Software Engineer (Full Stack, Frontend-Leaning) | Chicago, IL</p>
+              </div>
+              <ul>
+                <li>
+                  Boosted student engagement 40% by shipping Selena, a consumer-facing learning product on web and
+                  mobile, building reusable React.js and React Native components in TypeScript with continuous
+                  production deployment.
+                </li>
+                <li>
+                  Cut page load time 30% across 10K+ users by optimizing React rendering, code splitting, responsive
+                  layouts, and accessibility, backed by API integration with Python (Flask/FastAPI) services.
+                </li>
+                <li>
+                  Enabled ML-driven personalization by architecting REST APIs and data pipelines on PostgreSQL and
+                  Firebase, powering product analytics, model evaluation, and data-driven feature decisions.
+                </li>
+                <li>
+                  Doubled release frequency by introducing CI/CD automation (GitHub Actions), Jest and Pytest suites,
+                  and containerized deployments across frontend and backend codebases in an Agile startup environment.
+                </li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel</h3>
+                <p>Software Engineer (Full Stack)</p>
+              </div>
+              <ul>
+                <li>
+                  Improved API response times 40% with 99.99% uptime by pairing advanced React and TypeScript frontends
+                  with Python (Flask) and Java backend microservices in a frontend-leaning full-stack model at
+                  enterprise scale.
+                </li>
+                <li>
+                  Reduced manual processing time 60% by delivering end-to-end web applications (Learning & Development,
+                  IRIS, Coaching) with reusable React component libraries, REST API integration, and SQL/PostgreSQL data
+                  layers.
+                </li>
+                <li>
+                  Lifted course completion 25% by shipping AI-enabled product features, integrating ML-driven
+                  recommendations and analytics into user-facing workflows with Firebase realtime data and notifications.
+                </li>
+                <li>
+                  Owned features from concept through launch across the full SDLC, adopting AI-assisted development
+                  (GitHub Copilot) for implementation, testing, and code review while driving Agile practices, CI/CD
+                  pipelines, and production monitoring.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band projects" id="projects">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>Source code and demos for product, AI, systems, data, and mobile work</h2>
+          </div>
+          <div class="project-controls reveal" aria-label="Project filters">
+            <button type="button" class="filter-button active" data-filter="all">All</button>
+            <button type="button" class="filter-button" data-filter="product">Product</button>
+            <button type="button" class="filter-button" data-filter="ai">AI</button>
+            <button type="button" class="filter-button" data-filter="data">Data</button>
+            <button type="button" class="filter-button" data-filter="systems">Systems</button>
+            <button type="button" class="filter-button" data-filter="mobile">Mobile</button>
+          </div>
+
+          <div class="project-grid" id="project-grid">
+            <article class="project-card reveal" data-category="product ai data">
+              <p class="project-type">AI trading product</p>
+              <h3>TradeSentinel</h3>
+              <p>
+                Full-stack AI market-insights platform with a polished React/TypeScript frontend, serverless Python
+                inference APIs, OpenAI-powered analysis, and production monitoring.
+              </p>
+              <div class="tag-row"><span>React</span><span>TypeScript</span><span>OpenAI</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="product ai">
+              <p class="project-type">Agentic RAG</p>
+              <h3>AskMyStore</h3>
+              <p>
+                Consumer-facing agentic RAG application with embedding retrieval, LLM inference, DynamoDB-backed cloud
+                workflows, and an end-to-end deployed experience.
+              </p>
+              <div class="tag-row"><span>LangGraph</span><span>RAG</span><span>DynamoDB</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://ask-my-store.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="product">
+              <p class="project-type">React application</p>
+              <h3>STRANGERS</h3>
+              <p>
+                Deployed React application showing practical routing, state management, interactive UI flows, and
+                responsive front-end product work.
+              </p>
+              <div class="tag-row"><span>React</span><span>Vercel</span><span>UI</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="product">
+              <p class="project-type">Hiring workflow</p>
+              <h3>HireLoop</h3>
+              <p>
+                Recruiting workflow product that models candidate state, application flow, product actions, and
+                full-stack user journeys.
+              </p>
+              <div class="tag-row"><span>Full Stack</span><span>Workflow</span><span>Product</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/hireloop#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai">
+              <p class="project-type">LLM search</p>
+              <h3>LangChain Chat With Search</h3>
+              <p>
+                Search-augmented chat workflow combining retrieval, tool use, prompt orchestration, and generated
+                answers from external context.
+              </p>
+              <div class="tag-row"><span>LangChain</span><span>Search</span><span>LLM</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/LangChain-Chat-with-Search#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai">
+              <p class="project-type">Agent orchestration</p>
+              <h3>AgentFlow</h3>
+              <p>
+                OpenAI agent workflow project for planning, tool routing, multi-step execution, and runtime
+                coordination.
+              </p>
+              <div class="tag-row"><span>OpenAI</span><span>Agents</span><span>Workflow</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/openAI-Agent-SDK#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai systems">
+              <p class="project-type">Tool protocol</p>
+              <h3>MCP</h3>
+              <p>
+                Model Context Protocol exploration connecting model-driven applications to tools, resources, and
+                structured runtime context.
+              </p>
+              <div class="tag-row"><span>MCP</span><span>Tools</span><span>Runtime</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/MCP#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="data ai">
+              <p class="project-type">Recommendation research</p>
+              <h3>Movie Recommendation Systems Study</h3>
+              <p>
+                IEEE-published comparative study exploring feature engineering, recommender behavior, model evaluation,
+                and experiment quality.
+              </p>
+              <div class="tag-row"><span>ML</span><span>Research</span><span>Evaluation</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Demo / Paper</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="data systems">
+              <p class="project-type">Streaming analytics</p>
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>
+                Event-driven data pipeline for real-time market ingestion, processing, analytics, and high-throughput
+                stream handling.
+              </p>
+              <div class="tag-row"><span>Kafka</span><span>Python</span><span>Analytics</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems data">
+              <p class="project-type">Low-latency systems</p>
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Multi-threaded C++ feed handler for multicast UDP parsing, SBE decoding, gap recovery, and order-book
+                reconstruction.
+              </p>
+              <div class="tag-row"><span>C++</span><span>Concurrency</span><span>SBE</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <p class="project-type">Operating systems</p>
+              <h3>EXPOS</h3>
+              <p>
+                Experimental operating system project exploring OS internals, memory flow, process behavior, and
+                low-level runtime design.
+              </p>
+              <div class="tag-row"><span>OS</span><span>C</span><span>Runtime</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/EXPOS#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <p class="project-type">Kernel systems</p>
+              <h3>Character Device Driver</h3>
+              <p>
+                Linux character device driver work covering kernel interfaces, data transfer, and systems-level
+                programming.
+              </p>
+              <div class="tag-row"><span>C</span><span>Linux</span><span>Driver</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/Character-Device-Driver#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <p class="project-type">Hardware design</p>
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Processor implementation covering datapath design, instruction flow, hardware fundamentals, and compute
+                architecture.
+              </p>
+              <div class="tag-row"><span>Verilog</span><span>RISC</span><span>Hardware</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/Hardware-lab#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems product">
+              <p class="project-type">Cloud deployment</p>
+              <h3>Voting App</h3>
+              <p>
+                Kubernetes deployment project demonstrating container orchestration, service topology, and repeatable
+                deployment practices.
+              </p>
+              <div class="tag-row"><span>Kubernetes</span><span>Docker</span><span>DevOps</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/Kubernetes-K8#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="mobile product">
+              <p class="project-type">iOS app</p>
+              <h3>Pitch Perfect</h3>
+              <p>
+                iOS audio app exploring recording, playback, mobile interaction, and polished application state.
+              </p>
+              <div class="tag-row"><span>Swift</span><span>iOS</span><span>Audio</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/Pitch_Perfect#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="mobile product">
+              <p class="project-type">Android app</p>
+              <h3>TicTacToe Game</h3>
+              <p>
+                Android game project with mobile UI state, interactive game logic, and simple product flow design.
+              </p>
+              <div class="tag-row"><span>Android</span><span>Game</span><span>Mobile</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source Code</a>
+                <a href="https://github.com/devthedevil/TicTacToe-Game#readme" target="_blank" rel="noreferrer">Demo / README</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band research" id="research">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Research and stack</p>
+            <h2>Creator platforms reward product fluency, performance, trust, and intelligent workflows</h2>
+          </div>
+          <div class="research-grid">
+            <article class="research-card reveal">
+              <h3>Build Priorities</h3>
+              <ul class="priority-list">
+                <li>Creator monetization flows: subscriptions, payouts, entitlements, revenue insight.</li>
+                <li>Fast consumer UX: responsive React, stable interaction, accessibility, and performance budgets.</li>
+                <li>AI-native product layers: RAG, embeddings, agents, and explainable recommendation loops.</li>
+                <li>Launch discipline: CI/CD, test coverage, observability, docs, and product/design partnership.</li>
+              </ul>
+            </article>
+            <article class="research-card skill-card reveal">
+              <h3>Core Stack</h3>
+              <div class="skill-cloud" aria-label="Technical skills">
+                <span>React.js</span><span>TypeScript</span><span>React Native</span><span>Redux</span>
+                <span>Accessibility</span><span>FastAPI</span><span>Flask</span><span>Node.js</span>
+                <span>PostgreSQL</span><span>pgvector</span><span>Firebase</span><span>Redis</span>
+                <span>DynamoDB</span><span>OpenAI APIs</span><span>LangChain</span><span>Agents</span>
+                <span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>Jest</span><span>Pytest</span>
+              </div>
+              <div class="project-links research-links">
+                <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Publication</a>
+                <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+                <a href="mailto:devkumar.dklv@gmail.com">Email</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
